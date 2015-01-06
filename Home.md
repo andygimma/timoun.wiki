@@ -41,7 +41,7 @@
 - Behavioral testing
 - update manual
 
-Agency REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+##Agency REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Create db model
   - create views
   - use role based access
@@ -50,7 +50,7 @@ Agency REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Behavioral testing
   - update manual
 
-Program REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+##Program REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Create db model
   - create views
   - use role based access
@@ -59,7 +59,7 @@ Program REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Behavioral testing
   - update manual
 
-Service REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+##Service REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Create db model
   - create views
   - use role based access
@@ -67,3 +67,5 @@ Service REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - update admin panel
   - Behavioral testing
   - update manual
+
+###Feb 5 GIS workers join the project
