@@ -41,7 +41,7 @@
 - Behavioral testing
 - update manual
 
-##Agency REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+###Agency REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Create db model
   - create views
   - use role based access
@@ -50,7 +50,7 @@
   - Behavioral testing
   - update manual
 
-##Program REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+###Program REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Create db model
   - create views
   - use role based access
@@ -59,7 +59,7 @@
   - Behavioral testing
   - update manual
 
-##Service REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+###Service REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
   - Create db model
   - create views
   - use role based access
@@ -68,4 +68,26 @@
   - Behavioral testing
   - update manual
 
-###Feb 5 GIS workers join the project
+##Feb 5 GIS workers join the project
+###Create Maps - 1 week | 20 hours | Estimated Deliver Date Feb 11
+  - front end design
+  - behavioral design (when you hover, you should see x. When you click, you should see y)
+  - connect to geocoder Gmaps/OSM
+  - Behavioral testing
+  - update manual
+
+###Sync with IFormBuilder - 1 week | 20 hours | Estimated Deliver Date Feb 18
+  - Find how IFormBuilder creates forms
+  - Find out how to make sure the form stays the same (or do we allow for new fields?)
+  - make fields conform to database naming conventions (JSON with id?)
+  - send IFormBuilder info directly to our website
+  - extensive testing
+  - update manual
+
+###Test prototype in the field - 2 weeks | 10-40 hours | Estimated test dates February 18 - March 4
+  - field test all features
+  - accept request for front end (graphical) design updates
+  - find and fix bugs
+  - update manual
+
+## Launch March 5
