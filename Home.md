@@ -91,3 +91,10 @@
   - update manual
 
 ## Launch March 5
+
+###Finalize features - 2 week - | 10-20 hours | Estimated finalization dates March March 5 - March 19
+  - bug fixes
+  - graphical design updates
+  - final launch.
+  - update manual
+  
