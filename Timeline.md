@@ -83,7 +83,7 @@
   - send IFormBuilder info directly to our website
   - extensive testing
   - update manual
-  * Download CSV from iFormBuilder, then upload to our servers
+  * iFormBuilder has a url, where we can connect
 
 ###Test prototype in the field - 2 weeks | 10-40 hours | Estimated test dates February 18 - March 4
   - field test all features
