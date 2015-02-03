@@ -68,15 +68,7 @@
   - Behavioral testing
   - update manual
 
-##Feb 5 GIS workers join the project
-###Create Maps - 1 week | 20 hours | Estimated Deliver Date Feb 11
-  - front end design
-  - behavioral design (when you hover, you should see x. When you click, you should see y)
-  - connect to geocoder Gmaps/OSM
-  - Behavioral testing
-  - update manual
-
-###Sync with IFormBuilder - 1 week | 20 hours | Estimated Deliver Date Feb 18
+###Sync with IFormBuilder - 1 week | 20 hours | Estimated Deliver Date Feb 11
   - Find how IFormBuilder creates forms
   - Find out how to make sure the form stays the same (or do we allow for new fields?)
   - make fields conform to database naming conventions (JSON with id?)
@@ -84,6 +76,14 @@
   - extensive testing
   - update manual
   * iFormBuilder has a url, where we can connect
+
+##Feb 12 GIS workers join the project
+###Create Maps - 1 week | 20 hours | Estimated Deliver Date Feb 18
+  - front end design
+  - behavioral design (when you hover, you should see x. When you click, you should see y)
+  - connect to geocoder Gmaps/OSM
+  - Behavioral testing
+  - update manual
 
 ###Test prototype in the field - 2 weeks | 10-40 hours | Estimated test dates February 18 - March 4
   - field test all features
