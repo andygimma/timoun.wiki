@@ -86,7 +86,7 @@
   - Behavioral testing
   - update manual
 
-###Test prototype in the field - 2 weeks | 10-40 hours | Estimated test dates February 18 - March 4
+###Test prototype in the field - 2 weeks | 10-40 hours | Estimated test dates February 19 - March 4
   - field test all features
   - accept request for front end (graphical) design updates
   - find and fix bugs
