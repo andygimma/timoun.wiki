@@ -76,6 +76,7 @@
   - extensive testing
   - update manual
   * iFormBuilder has a url, where we can connect
+  * Add Search capabilities
 
 ##Feb 12 GIS workers join the project
 ###Create Maps - 1 week | 20 hours | Estimated Deliver Date Feb 18
