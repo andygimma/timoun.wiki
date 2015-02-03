@@ -50,7 +50,7 @@
   - Behavioral testing
   - update manual
 
-###Program REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+###Program REST - 3 days | 8 hours | Estimated Deliver Date Feb 1
   - Create db model
   - create views
   - use role based access
@@ -59,7 +59,7 @@
   - Behavioral testing
   - update manual
 
-###Service REST - 3 days | 8 hours | Estimated Deliver Date Jan 29
+###Service REST - 3 days | 8 hours | Estimated Deliver Date Feb 4
   - Create db model
   - create views
   - use role based access
